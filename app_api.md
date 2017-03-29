@@ -1,3 +1,4 @@
+Terminal 1 (as a server):  
 ```
 $ docker run --rm --volume $(pwd):/opt/demo --publish 5000:5000 --tty stharrold/demo:v0.0.1_20170329T050000Z python demo/app_api/main.py api
 [...]
@@ -8,6 +9,7 @@ $ docker run --rm --volume $(pwd):/opt/demo --publish 5000:5000 --tty stharrold/
 172.17.0.1 - - [29/Mar/2017 05:05:41] "POST /api HTTP/1.1" 200 -
 ```
 
+Terminal 2 (as a client):  
 ```
 $ python
 Python 3.6.0 |Anaconda 4.3.0 (x86_64)| (default, Dec 23 2016, 13:19:00) 
